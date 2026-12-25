@@ -86,7 +86,7 @@ a{color:inherit}
 
 /* ---------- Portada: todo se mide en --u para que el afiche crezca entero ---------- */
 .portada{position:relative;overflow:hidden;background:var(--crema)}
-.portada-caja{position:relative;width:var(--ancho-portada);max-width:calc(100vw - 40px);height:calc(var(--u)*51);margin-inline:auto}
+.portada-caja{position:relative;width:var(--ancho-portada);max-width:calc(100% - var(--margen)*2);height:calc(var(--u)*51);margin-inline:auto}
 .portada .franja{position:relative;z-index:1}
 .franja{height:calc(var(--f,64px));background:url(../img/franja-roja.svg) repeat-x 50% 0/auto 100%}
 .portada .franja{--f:calc(var(--u)*5)}

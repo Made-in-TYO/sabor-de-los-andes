@@ -215,13 +215,20 @@
   function abrir(d) {
     if (d.open) return;
     d.showModal();
-    document.documentElement.style.overflow = 'hidden';
+    var raiz = document.documentElement;
+    if (raiz.style.overflow !== 'hidden') {
+      // el ancho de la barra de desplazamiento se compensa para que la página no salte
+      document.body.style.paddingRight = window.innerWidth - raiz.clientWidth + 'px';
+      raiz.style.overflow = 'hidden';
+    }
     var t = $('h2', d);
     if (t) t.focus({ preventScroll: true });
   }
   [cajon, chat].forEach(function (d) {
     d.addEventListener('close', function () {
-      if (!cajon.open && !chat.open) document.documentElement.style.overflow = '';
+      if (cajon.open || chat.open) return;
+      document.documentElement.style.overflow = '';
+      document.body.style.paddingRight = '';
     });
     d.addEventListener('click', function (e) { // clic fuera del panel
       if (e.target !== d) return;
