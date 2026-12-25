@@ -152,6 +152,16 @@ a{color:inherit}
 .mitad.elegida .boton [data-txt]::before{content:"";display:inline-block;width:18px;height:10px;border:solid var(--navy);border-width:0 0 4px 4px;rotate:-45deg;margin-right:12px;translate:0 -4px}
 @media (hover:hover){.mitad:hover .m-caja{rotate:0deg}.mitad-roja:hover .m-pimiento{rotate:-4deg}.mitad-verde:hover .m-aji{rotate:-10deg}}
 
+/* Tercer sabor: todavía es un plan, por eso la caja va solo en puntadas */
+.pronto{display:grid;grid-template-columns:1fr 1fr;align-items:center;background:var(--noche);color:var(--crema);padding-block:clamp(36px,3.6vw,56px);--lado:max(var(--margen),calc((100vw - 1300px)/2))}
+.pronto-texto{padding:0 var(--margen) 0 var(--lado)}
+.etiqueta{display:inline-block;background:var(--oro);color:var(--navy);font-weight:800;font-size:15px;line-height:1.2;padding:8px 16px;clip-path:var(--escalon);--e:3px}
+.pronto h3{margin-top:18px;font-size:clamp(26px,2.7vw,42px);font-weight:900;line-height:1.02;letter-spacing:-.02em;max-width:13em}
+.pronto-texto p:last-child{margin-top:14px;max-width:30em;font-size:clamp(16.5px,1.25vw,18px)}
+.pronto-caja{position:relative;width:clamp(150px,13vw,184px);margin-inline:auto;rotate:4deg;display:grid;justify-items:center;align-content:center;gap:4px;aspect-ratio:150/222}
+.pronto-caja svg{position:absolute;inset:0;width:100%;fill:none;stroke:var(--oro);stroke-width:2.6;stroke-dasharray:7 5}
+.pronto-caja img{width:37%;height:auto;translate:24% 0}
+
 /* ---------- Qué trae la caja ---------- */
 .contenido{padding-block:var(--aire);overflow:hidden}
 .contenido-caja{display:grid;grid-template-columns:minmax(0,1.18fr) minmax(0,1fr);gap:clamp(32px,6vw,100px);align-items:center}
@@ -387,6 +397,9 @@ dialog h2{font-size:32px;outline:none}
   .mitades{grid-template-columns:1fr}
   .mitad-foto{height:clamp(390px,104vw,640px)}
   .mitad-roja .mitad-texto,.mitad-verde .mitad-texto{padding-inline:var(--margen)}
+  .pronto{grid-template-columns:1fr auto;align-items:center;gap:8px;padding-inline:var(--margen)}
+  .pronto-texto{padding:0}
+  .pronto-caja{width:clamp(96px,26vw,150px);margin:0}
   .contenido-caja,.precios-caja,.pedido-caja{grid-template-columns:minmax(0,1fr)}
   .abierta{width:min(100%,560px);margin-inline:auto}
   .contenido-texto{display:contents}
