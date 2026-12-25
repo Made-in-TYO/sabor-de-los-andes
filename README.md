@@ -34,6 +34,7 @@
 
 - `caja-rocoto.webp`: коробка Rocoto, Pimiento y Huacatay
 - `caja-aji.webp`: коробка Ají, Perejil y Culantro
+- `caja-exclusiva.webp`: коробка третьего вкуса на плашке «Próximamente»
 - `caja-abierta.webp`: открытая коробка
 - `sobre-quinua-1.webp`, `sobre-quinua-2.webp`: пакетики киноа
 - `sobre-salsa.webp`: саше соуса
