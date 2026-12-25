@@ -23,7 +23,7 @@
   --piramides:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='96' height='48' viewBox='0 0 96 48' shape-rendering='crispEdges'%3E%3Cpath d='M0 48V40H8V32H16V24H24V16H32V8H40V0H56V8H64V16H72V24H80V32H88V40H96V48Z'/%3E%3C/svg%3E");
 }
 *,*::before,*::after{box-sizing:border-box}
-html{scroll-behavior:smooth;scroll-padding-top:84px;-webkit-text-size-adjust:100%}
+html{scroll-behavior:smooth;scroll-padding-top:71px;-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--crema);color:var(--navy);font:500 17px/1.55 Montserrat,"Segoe UI",Arial,sans-serif;overflow-x:clip}
 img,svg{display:block;max-width:100%;height:auto}
 h1,h2,h3,p,ul,ol,dl,dd,figure{margin:0;padding:0}
@@ -226,6 +226,7 @@ a{color:inherit}
 
 .arma,.ticket{background:var(--crema);color:var(--navy);clip-path:var(--escalon);--e:10px;padding:clamp(28px,3.2vw,46px) clamp(22px,3vw,44px)}
 .arma .boton,.ticket .boton,.arma .rapido button{--e:5px}
+.arma{scroll-margin-top:16px}
 .arma h3{font-size:clamp(28px,2.6vw,38px);font-weight:900}
 .rapido{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:20px}
 .rapido button{min-height:50px;font-weight:700;font-size:15.5px;background:rgba(16,35,75,.1);clip-path:var(--escalon);--e:4px;transition:background-color .2s,color .2s}
@@ -365,7 +366,7 @@ dialog h2{font-size:32px;outline:none}
 @media (max-width:860px){
   .marca-q{height:42px}.marca-p{height:34px}.marcas{gap:8px}.por{font-size:20px}
   .cabecera-caja{height:64px}
-  html{scroll-padding-top:72px}
+  html{scroll-padding-top:63px}
 
   .portada{--u:min(1vw,7.4px);--corre:0px}
   .portada-caja{height:auto;width:auto;max-width:none;margin-inline:0;padding:22px var(--margen) 0;display:flex;flex-direction:column}
